@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.3
+
+- Bump crowdsec version to 1.8.3
+
 ## 1.8.2
 
 - Bump crowdsec version to 1.8.2
